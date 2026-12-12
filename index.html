@@ -1,682 +1,343 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <!-- EDIT: put your real name here -->
-        <title>KAMUKAMA OSBERT | Software Engineer, Mbarara</title>
-        <meta content="width=device-width, initial-scale=1.0" name="viewport">
-        <meta content="software engineer, Mbarara, Uganda, RAG, prompt engineering, ethical hacking, digital forensics, Flutter, web development, graphic design" name="keywords">
-        <meta content="Portfolio of a final-year Software Engineering student at Mbarara University of Science and Technology, and CEO of Virtual Room Beddings." name="description">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kamukama Osbert | Software Engineer, Mbarara</title>
+  <meta name="description" content="Kamukama Osbert: software engineer in Mbarara, Uganda. Web and mobile apps, RAG and AI tools, cyber security, and founder of Virtual Room Beddings &amp; Comfort.">
+  <meta name="keywords" content="software engineer, Mbarara, Uganda, RAG, prompt engineering, ethical hacking, digital forensics, Flutter, web development, graphic design, bedding">
+  <meta name="theme-color" content="#1F4FE0">
+  <meta property="og:title" content="Kamukama Osbert | Software Engineer">
+  <meta property="og:description" content="Web &amp; mobile apps, AI tools, security testing, and Virtual Room Beddings in Mbarara.">
+  <meta property="og:image" content="img/hero.png">
+  <link href="img/favicon.ico" rel="icon">
+  <link href="img/favicon.png" rel="apple-touch-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="css/site.css" rel="stylesheet">
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
 
-        <!-- Favicon -->
-        <link href="img/favicon.ico" rel="icon">
-        <link href="img/favicon.png" rel="apple-touch-icon">
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#home">kamukama<span>.</span>osbert</a>
+    <nav class="nav-links" aria-label="Main">
+      <a class="nav-link on" href="#home">Home</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#services">Services</a>
+      <a class="nav-link" href="#work">Work</a>
+      <a class="nav-link" href="#business">Business</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="#contact"><span>Let's talk</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span></button>
+  </div>
+</header>
 
-        <!-- Google Font -->
-        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <div class="pill rise"><span class="live"></span>Available for freelance · Mbarara, Uganda</div>
+      <h1 class="rise r2">Kamukama<br>Osbert<span class="dot">.</span></h1>
+      <p class="role rise r3">I'm a <b id="role">Software Engineer</b><span class="caret"></span></p>
+      <p class="bio rise r4">I build web &amp; mobile apps, AI tools that answer from your own data, and I test systems for security gaps. I also run a bedding business.</p>
+      <div class="row-btns rise r5">
+        <a class="btn" href="#work"><span>See my work</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+        <a class="btn" data-tone="ghost" href="#contact"><span>Hire me</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+      </div>
+      <div class="stats rise r6">
+        <div><div class="stat-n" data-count="6" data-suffix="+">6+</div><div class="stat-l">Projects shipped</div></div>
+        <div><div class="stat-n" data-count="4">4</div><div class="stat-l">Disciplines</div></div>
+        <div><div class="stat-n">Yr 4</div><div class="stat-l">Software Eng., MUST</div></div>
+        <a class="scroll-hint" href="#about"><span class="drip"></span>SCROLL</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="portrait-panel pop">
+        <div class="sun"></div>
+        <div class="ring"></div>
+        <img src="img/hero.png" alt="Kamukama Osbert">
+      </div>
+      <div class="chip chip-a float">
+        <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+        <div><b>React · FastAPI</b><small>Main stack</small></div>
+      </div>
+      <div class="chip chip-b float d2">
+        <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M3 18h18v3H3z"/></svg></div>
+        <div><b>Founder &amp; CEO</b><small>Virtual Room Beddings</small></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-        <!-- CSS Libraries -->
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" rel="stylesheet">
-        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-        <link href="lib/animate/animate.min.css" rel="stylesheet">
-        <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-        <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+<!-- MARQUEE -->
+<div class="marquee-wrap" aria-hidden="true">
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>Web Apps</span><i>✦</i><span>Flutter</span><i>✦</i><span>RAG &amp; AI</span><i>✦</i><span>Ethical Hacking</span><i>✦</i><span>Digital Forensics</span><i>✦</i><span>Brand Design</span><i>✦</i>
+      <span>Web Apps</span><i>✦</i><span>Flutter</span><i>✦</i><span>RAG &amp; AI</span><i>✦</i><span>Ethical Hacking</span><i>✦</i><span>Digital Forensics</span><i>✦</i><span>Brand Design</span><i>✦</i>
+    </div>
+  </div>
+</div>
 
-        <!-- Template Stylesheet -->
-        <link href="css/style.css" rel="stylesheet">
-        <link href="css/custom.css" rel="stylesheet">
-    </head>
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="wrap">
+    <div class="about-photo from-l">
+      <img src="img/about.jpg" alt="Osbert working with a teammate" loading="lazy">
+      <div class="badge-y"><b data-count="6" data-suffix="+">6+</b><span>projects live on GitHub</span></div>
+    </div>
+    <div class="from-r">
+      <div class="eb reveal"><span class="eb-n">01</span><span>About me</span></div>
+      <h2 class="sec-title">Engineer, builder<br>&amp; <em class="it" style="color:var(--color-primary)">entrepreneur.</em></h2>
+      <p>Final-year Software Engineering student at MUST. I like turning rough ideas into products people actually use, and I care about how they look as much as how they work.</p>
+      <p>Outside code, I run <strong style="color:var(--color-ink)">Virtual Room Beddings</strong> in Mbarara.</p>
+      <div class="stack">
+        <div><small>FRONTEND</small><b>React · Flutter</b></div>
+        <div><small>BACKEND</small><b>Python · FastAPI</b></div>
+        <div><small>AI</small><b>RAG · Prompting</b></div>
+        <div><small>SECURITY</small><b>Kali · Bash</b></div>
+      </div>
+      <div class="row-btns" style="margin-top:32px">
+        <a class="btn" href="#contact"><span>Work with me</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+        <a class="btn" data-tone="ghost" href="https://github.com/kamukamaosbertl" target="_blank" rel="noopener"><span>GitHub</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <body data-spy="scroll" data-target=".navbar" data-offset="51">
-        <!-- Nav Bar Start -->
-        <div class="navbar navbar-expand-lg bg-light navbar-light">
-            <div class="container-fluid">
-                <!-- Logo -->
-                <a href="index.html" class="navbar-brand" style="font-size: 22px; line-height: 1; letter-spacing: 1px; font-weight: 800;">
-                    <span style="color: #E0A722;">MY</span>PORTFOLIO<span style="color: #E0A722;">.</span>
-                </a>
-                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+<!-- SERVICES -->
+<section class="section alt" id="services">
+  <div class="wrap">
+    <div class="head-row">
+      <div><div class="eb reveal"><span class="eb-n">02</span><span>What I do</span></div><h2 class="sec-title">Services</h2></div>
+      <p class="reveal">Four things I do well. Hover a card to see it light up.</p>
+    </div>
+    <div class="svc-grid" data-stagger>
+      <div class="svc reveal">
+        <div class="svc-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <h3>Web &amp; Mobile</h3><p>Responsive sites and Flutter apps for Android &amp; iOS.</p>
+      </div>
+      <div class="svc hot reveal">
+        <div class="svc-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 7V4M9 12h.01M15 12h.01M9 16h6"/></svg></div>
+        <h3>RAG &amp; AI</h3><p>Chatbots that answer from your own documents and data.</p>
+      </div>
+      <div class="svc reveal">
+        <div class="svc-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>Cyber Security</h3><p>Pen-testing, forensics and Bash automation on Kali.</p>
+      </div>
+      <div class="svc reveal">
+        <div class="svc-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="2.5"/><path d="M3 21l6-6M14 14l-4 4-3-3 4-4M17 3l4 4-7 7-4-4z"/></svg></div>
+        <h3>Graphic Design</h3><p>Logos, brand kits, posters and app UI.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-                <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
-                    <div class="navbar-nav ml-auto">
-                        <a href="#home" class="nav-item nav-link active">Home</a>
-                        <a href="#about" class="nav-item nav-link">About</a>
-                        <a href="#service" class="nav-item nav-link">Services</a>
-                        <a href="#security" class="nav-item nav-link">Cyber Security</a>
-                        <a href="#experience" class="nav-item nav-link">Experience</a>
-                        <a href="#portfolio" class="nav-item nav-link">Projects</a>
-                        <a href="#business" class="nav-item nav-link">My Business</a>
-                        <a href="#contact" class="nav-item nav-link">Contact</a>
-                    </div>
-                </div>
-            </div>
+<!-- SECURITY -->
+<section class="section dark sec">
+  <div class="wrap">
+    <div>
+      <div class="eb reveal" data-tone="light"><span class="eb-n">03</span><span>Cyber security</span></div>
+      <h2 class="sec-title reveal">I find the holes<br>before others <em class="it" style="color:var(--color-accent)">do.</em></h2>
+      <div class="term from-l">
+        <div class="dots"><span style="background:var(--color-red)"></span><span style="background:var(--color-accent)"></span><span style="background:var(--color-primary)"></span></div>
+        <div><span class="p">osbert@kali</span>:~$ nmap -sV target.local</div>
+        <div class="o">22/tcp open ssh · 80/tcp open http</div>
+        <div><span class="p">osbert@kali</span>:~$ ./recon.sh --report<span class="caret" style="background:#fff"></span></div>
+      </div>
+    </div>
+    <div data-stagger>
+      <div class="sec-item reveal"><div class="n">01</div><div><h3>Ethical Hacking</h3><p>Authorised pen-tests of web apps and networks, with clear fix reports.</p><div class="tags"><span class="tag" data-tone="onblue">Nmap</span><span class="tag" data-tone="onblue">Burp Suite</span><span class="tag" data-tone="onblue">Metasploit</span><span class="tag" data-tone="onblue">Wireshark</span></div></div></div>
+      <div class="sec-item reveal"><div class="n">02</div><div><h3>Digital Forensics</h3><p>Recovering evidence from computers, phones and networks.</p><div class="tags"><span class="tag" data-tone="onblue">Autopsy</span><span class="tag" data-tone="onblue">FTK Imager</span><span class="tag" data-tone="onblue">Volatility</span></div></div></div>
+      <div class="sec-item reveal"><div class="n">03</div><div><h3>Bash on Kali Linux</h3><p>Scripts that automate recon, log analysis and evidence collection.</p><div class="tags"><span class="tag" data-tone="onblue">Bash</span><span class="tag" data-tone="onblue">grep / awk / sed</span><span class="tag" data-tone="onblue">cron</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section" id="experience">
+  <div class="wrap">
+    <div class="eb reveal"><span class="eb-n">04</span><span>Experience</span></div>
+    <h2 class="sec-title reveal">Where I've worked</h2>
+    <div class="xp" data-stagger>
+      <div class="xp-row reveal"><span>2026 – Now</span><h3>Founder &amp; CEO</h3><span class="muted">Virtual Room Beddings</span><span class="xp-dot" style="background:var(--color-accent)"></span></div>
+      <div class="xp-row reveal"><span>Current</span><h3>Mobile Developer</h3><span class="muted">TUKU Ride · Flutter / BLoC</span><span class="xp-dot" style="background:var(--color-primary)"></span></div>
+      <div class="xp-row reveal"><span>Internship</span><h3>Cyber Security Intern</h3><span class="muted">Kreative Campus</span><span class="xp-dot" style="background:var(--color-red)"></span></div>
+      <div class="xp-row reveal"><span>Ongoing</span><h3>Freelance Dev &amp; Designer</h3><span class="muted">Self-employed</span><span class="xp-dot" style="background:var(--color-primary)"></span></div>
+      <div class="xp-row reveal"><span>Year 4</span><h3>BSc Software Engineering</h3><span class="muted">Mbarara University (MUST)</span><span class="xp-dot" style="background:var(--color-ink)"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="section" id="work" style="padding-top:0">
+  <div class="wrap">
+    <div class="head-row">
+      <div><div class="eb reveal"><span class="eb-n">05</span><span>Selected work</span></div><h2 class="sec-title reveal">Featured projects</h2></div>
+      <div class="filters reveal">
+        <button class="filter on" data-filter="*">All</button>
+        <button class="filter" data-filter="mobile">Mobile</button>
+        <button class="filter" data-filter="web">Web &amp; Systems</button>
+        <button class="filter" data-filter="auto">Automation</button>
+      </div>
+    </div>
+    <div class="work-grid" data-stagger>
+        <a class="pc reveal" data-cat="web" href="https://github.com/kamukamaosbertl/ClariBox-app" target="_blank" rel="noopener">
+          <div class="pc-img"><img src="img/projects/claribox.jpg" alt="ClariBox screenshot" loading="lazy"><span class="pc-cat">AI · Web</span></div>
+          <div class="pc-body"><div><h3>ClariBox</h3><p>AI anonymous suggestion box</p></div><span class="pc-go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div>
+        </a>
+        <a class="pc reveal" data-cat="mobile" href="https://github.com/kamukamaosbertl/leak-monitor-system" target="_blank" rel="noopener">
+          <div class="pc-img"><img src="img/projects/leak-monitor.jpg" alt="Leak Monitor screenshot" loading="lazy"><span class="pc-cat">Mobile</span></div>
+          <div class="pc-body"><div><h3>Leak Monitor</h3><p>Flutter app + FastAPI backend</p></div><span class="pc-go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div>
+        </a>
+        <a class="pc reveal" data-cat="mobile" href="https://github.com/kamukamaosbertl/Swaap_App" target="_blank" rel="noopener">
+          <div class="pc-img"><img src="img/projects/swapp.jpg" alt="Swapp screenshot" loading="lazy"><span class="pc-cat">Mobile</span></div>
+          <div class="pc-body"><div><h3>Swapp</h3><p>Flutter trading app</p></div><span class="pc-go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div>
+        </a>
+        <a class="pc reveal" data-cat="web" href="https://github.com/kamukamaosbertl/MHARS" target="_blank" rel="noopener">
+          <div class="pc-img"><img src="img/projects/mhars.jpg" alt="MHARS screenshot" loading="lazy"><span class="pc-cat">Web &amp; Systems</span></div>
+          <div class="pc-body"><div><h3>MHARS</h3><p>Mental health advocacy system</p></div><span class="pc-go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div>
+        </a>
+        <a class="pc reveal" data-cat="web" href="https://github.com/ignatioust52/Feza-Creative_Agency" target="_blank" rel="noopener">
+          <div class="pc-img"><img src="img/projects/feza.jpg" alt="Feza Creative screenshot" loading="lazy"><span class="pc-cat">Website</span></div>
+          <div class="pc-body"><div><h3>Feza Creative</h3><p>Agency portfolio site</p></div><span class="pc-go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div>
+        </a>
+        <a class="pc reveal" data-cat="auto" href="https://github.com/kamukamaosbertl/Cyphex" target="_blank" rel="noopener">
+          <div class="pc-img"><img src="img/projects/cyphex.jpg" alt="Cyphex screenshot" loading="lazy"><span class="pc-cat">Automation</span></div>
+          <div class="pc-body"><div><h3>Cyphex</h3><p>Auto-likes WhatsApp statuses</p></div><span class="pc-go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div>
+        </a>
+    </div>
+    <div class="center reveal"><a class="btn" data-tone="ghost" href="https://github.com/kamukamaosbertl" target="_blank" rel="noopener"><span>All projects on GitHub</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div>
+  </div>
+</section>
+
+<!-- BUSINESS -->
+<section class="section alt" id="business">
+  <div class="wrap">
+    <div class="head-row" style="flex-direction:row;align-items:flex-end">
+      <div><div class="eb reveal"><span class="eb-n">06</span><span>My business</span></div><h2 class="sec-title reveal">Virtual Room<br>Beddings &amp; Comfort</h2></div>
+      <div class="biz-logo reveal"><img src="img/business/logo.jpg" alt="Virtual Room Beddings &amp; Comfort logo"></div>
+    </div>
+
+    <div class="biz-top">
+      <div class="story from-l">
+        <div class="sun"></div>
+        <a class="loc" href="https://maps.app.goo.gl/jbthQtqhUp85wpx5A" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Mile 3, Mbarara</a>
+        <h3>Comfort you<br>can <em class="it">feel.</em></h3>
+        <p>Quality bedding and home linen at fair prices, from sheets and duvets to towels and toppers.</p>
+        <div class="nums">
+          <div><b data-count="10">10</b><span>Product lines</span></div>
+          <div><b>2026</b><span>Founded</span></div>
+          <div><b>Mbarara</b><span>Mile 3 shop</span></div>
         </div>
-        <!-- Nav Bar End -->
-
-
-        <!-- Hero Start -->
-        <div class="hero" id="home">
-            <div class="container-fluid">
-                <div class="row align-items-center">
-                    <div class="col-sm-12 col-md-6">
-                        <div class="hero-content">
-                            <div class="hero-text">
-                                <p>Hello, I'm</p>
-                                <!-- EDIT: your full name -->
-                                <h1>KAMUKAMA OSBERT</h1>
-                                <h2></h2>
-                                <!-- Roles typed one after another. Keep them separated by ", " -->
-                                <div class="typed-text">Software Engineer, RAG Systems Developer, Prompt Engineer, Cyber Security Analyst, Ethical Hacker, Web & Mobile App Developer, Graphic Designer, CEO of Virtual Room Beddings</div>
-                            </div>
-                            <div class="hero-btn">
-                                <a class="btn" href="#contact">Hire Me</a>
-                                <a class="btn" href="#portfolio">See My Work</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-sm-12 col-md-6 d-none d-md-block">
-                        <div class="hero-image">
-                            <!-- EDIT: replace img/hero.png with your own photo (a PNG with transparent background looks best) -->
-                            <img src="img/hero.png" alt="Photo of me">
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <div class="row-btns">
+          <a class="btn" data-tone="yellow" href="https://wa.me/256793702186?text=Hi%21%20I%20would%20like%20to%20order%20from%20Virtual%20Room%20Beddings." target="_blank" rel="noopener"><span>Order on WhatsApp</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <a class="btn" data-tone="light" href="https://maps.app.goo.gl/jbthQtqhUp85wpx5A" target="_blank" rel="noopener"><span>Find us on Google</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
         </div>
-        <!-- Hero End -->
-
-
-        <!-- About Start -->
-        <div class="about wow fadeInUp" data-wow-delay="0.1s" id="about">
-            <div class="container-fluid">
-                <div class="row align-items-center">
-                    <div class="col-lg-6">
-                        <div class="about-img">
-                            <!-- About photo: img/about.jpg -->
-                            <img src="img/about.jpg" alt="About me">
-                        </div>
-                    </div>
-                    <div class="col-lg-6">
-                        <div class="about-content">
-                            <div class="section-header text-left">
-                                <p>Learn About Me</p>
-                                <h2>Engineer, Builder &amp; Entrepreneur</h2>
-                            </div>
-                            <div class="about-text">
-                                <p>
-                                    I'm a final-year Software Engineering student at Mbarara University of Science and Technology (MUST), Uganda, who loves turning ideas into real, working products. I build web and mobile applications, develop AI solutions powered by Retrieval-Augmented Generation (RAG) and prompt engineering, and protect systems through cyber security, including ethical hacking, digital forensics and Bash scripting on Kali Linux.
-                                </p>
-                                <p>
-                                    My strongest stack is <strong>JavaScript with React</strong> for fast, interactive interfaces and <strong>Python with FastAPI</strong> for secure, high-performance APIs and AI backends. As a graphic designer too, I make sure everything I build looks as good as it works.
-                                </p>
-                                <p>
-                                    Beyond tech, I'm the Founder &amp; CEO of <strong>Virtual Room Beddings</strong> in Mbarara, where I lead a growing business and bring the same drive for quality to every customer we serve.
-                                </p>
-                                                            </div>
-                            <!-- EDIT: adjust the percentages (both the text and aria-valuenow) to match your own level -->
-                            <div class="skills">
-                                <div class="skill-name">
-                                    <p>Web &amp; Mobile App Development</p><p>90%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                                <div class="skill-name">
-                                    <p>RAG Systems &amp; Prompt Engineering</p><p>90%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                                <div class="skill-name">
-                                    <p>Cyber Security (Ethical Hacking &amp; Forensics)</p><p>85%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                                <div class="skill-name">
-                                    <p>Bash Scripting on Kali Linux</p><p>85%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                                <div class="skill-name">
-                                    <p>Graphic Design</p><p>85%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                            </div>
-                                                        <!-- To show the CV button: add cv.pdf to this folder, then delete the two comment marks around the next line -->
-                            <!-- <a class="btn" href="cv.pdf" target="_blank">Download My CV</a> -->
-                        </div>
-                    </div>
-                </div>
-            </div>
+      </div>
+      <a class="bz-tile bz-hero from-r" href="img/business/photo-3.jpeg">
+        <img class="par" src="img/business/photo-3.jpeg" alt="Four-poster bed with canopy net" loading="lazy">
+        <span class="bz-cap">Four-poster canopy nets</span>
+        <div class="prio">
+          <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.5 7 .9-5.1 4.8 1.3 7-6.2-3.5L5.8 21l1.3-7L2 9.4l7-.9z"/></svg></div>
+          <div><b>Your comfort</b><small>is our priority</small></div>
         </div>
-        <!-- About End -->
+      </a>
+    </div>
 
+    <div class="bento" data-stagger>
+      <a class="bz-tile tall reveal" href="img/business/photo-2.jpeg"><img src="img/business/photo-2.jpeg" alt="Round canopy net over a bed" loading="lazy"><span class="bz-cap">Round canopy nets</span></a>
+      <a class="bz-tile reveal" href="img/business/photo-1.jpeg"><img src="img/business/photo-1.jpeg" alt="Fitted bedsheet with pillow cases" loading="lazy"><span class="bz-cap">Fitted sheet sets</span></a>
+      <a class="bz-tile reveal" href="img/business/photo-5.jpeg"><img src="img/business/photo-5.jpeg" alt="Packed floral duvet" loading="lazy"><span class="bz-cap">Duvets</span></a>
+      <a class="bz-tile tall reveal" href="img/business/photo-4.jpeg"><img src="img/business/photo-4.jpeg" alt="Stack of waterproof mattress protectors" loading="lazy"><span class="bz-cap">Waterproof protectors</span></a>
+      <a class="bz-tile wide reveal" href="img/business/photo-6.jpeg"><img src="img/business/photo-6.jpeg" alt="Quilted mattress protector on a bed" style="object-position:center 60%" loading="lazy"><span class="bz-cap">Quilted mattress protectors</span></a>
+    </div>
 
-        <!-- Service Start -->
-        <div class="service" id="service">
-            <div class="container">
-                <div class="section-header text-center wow zoomIn" data-wow-delay="0.1s">
-                    <p>What I Do</p>
-                    <h2>Services I Offer</h2>
-                </div>
-                <div class="row">
-                    <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.0s">
-                        <div class="service-item">
-                            <div class="service-icon">
-                                <i class="fa fa-laptop-code"></i>
-                            </div>
-                            <div class="service-text">
-                                <h3>Web &amp; Mobile Apps</h3>
-                                <p>
-                                    Responsive websites, web systems and cross-platform Android/iOS apps built with Flutter.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.2s">
-                        <div class="service-item">
-                            <div class="service-icon">
-                                <i class="fa fa-robot"></i>
-                            </div>
-                            <div class="service-text">
-                                <h3>RAG Systems &amp; Prompt Engineering</h3>
-                                <p>
-                                    AI assistants and chatbots that answer from your own documents and data, with well-engineered prompts.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.4s">
-                        <div class="service-item">
-                            <div class="service-icon">
-                                <i class="fa fa-shield-alt"></i>
-                            </div>
-                            <div class="service-text">
-                                <h3><a href="#security" class="service-link">Cyber Security</a></h3>
-                                <p>
-                                    Ethical hacking, digital forensics and Bash automation on Kali Linux to find and fix weaknesses.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.6s">
-                        <div class="service-item">
-                            <div class="service-icon">
-                                <i class="fa fa-palette"></i>
-                            </div>
-                            <div class="service-text">
-                                <h3>Graphic Design</h3>
-                                <p>
-                                    Logos, brand identities, posters, flyers, social media graphics and app/website UI designs.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- Service End -->
+    <div class="new-head reveal">
+      <h3>New in <em class="it">store</em></h3>
+      <span>Fresh stock at Mile 3 this month</span>
+    </div>
+    <div class="new-grid" data-stagger>
+      <a class="bz-tile reveal" href="img/business/comforter-set.jpg"><img src="img/business/comforter-set.jpg" alt="4-piece comforter set on a bed" loading="lazy"><span class="bz-cap">4-piece comforter sets</span><span class="new-badge">NEW</span></a>
+      <a class="bz-tile reveal" href="img/business/canopy-teal.jpg"><img src="img/business/canopy-teal.jpg" alt="Teal canopy bed net" loading="lazy"><span class="bz-cap">Teal canopy nets</span></a>
+      <a class="bz-tile reveal" href="img/business/canopy-white.jpg"><img src="img/business/canopy-white.jpg" alt="White canopy bed net" loading="lazy"><span class="bz-cap">White canopy nets</span></a>
+      <a class="bz-tile reveal" href="img/business/towels.jpg"><img src="img/business/towels.jpg" alt="Stack of soft towels" loading="lazy"><span class="bz-cap">Soft bath towels</span></a>
+    </div>
 
+    <div class="stock reveal">
+      <div>
+        <h3>What we stock</h3>
+        <p>Tap any item to ask for sizes, colours and prices on WhatsApp.</p>
+        <div class="tags" style="margin-top:24px"><span class="tag" data-tone="yellow">Bedroom</span><span class="tag" data-tone="onblue">Bathroom</span><span class="tag" data-tone="onblue">Protection</span></div>
+        <a class="ig" href="https://www.instagram.com/virtualroom_beddingz" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>@virtualroom_beddingz</a>
+      </div>
+      <div class="prods"><a class="prod" href="https://wa.me/256793702186?text=Hi%21%20I%20would%20like%20to%20ask%20about%20your%20bedsheets%20%28sizes%2C%20colours%20and%20prices%29." target="_blank" rel="noopener">Bedsheets<span>→</span></a><a class="prod" href="https://wa.me/256793702186?text=Hi%21%20I%20would%20like%20to%20ask%20about%20your%20duvets%20%28sizes%2C%20colours%20and%20prices%29." target="_blank" rel="noopener">Duvets<span>→</span></a><a class="prod" href="https://wa.me/256793702186?text=Hi%21%20I%20would%20like%20to%20ask%20about%20your%20pillows%20%28sizes%2C%20colours%20and%20prices%29." target="_blank" rel="noopener">Pillows<span>→</span></a><a class="prod" href="https://wa.me/256793702186?text=Hi%21%20I%20would%20like%20to%20ask%20about%20your%20duvet%20covers%20%28sizes%2C%20colours%20and%20prices%29." target="_blank" rel="noopener">Duvet Covers<span>→</span></a><a class="prod" href="https://wa.me/256793702186?text=Hi%21%20I%20would%20like%20to%20ask%20about%20your%20pillow%20covers%20%28sizes%2C%20colours%20and%20prices%29." target="_blank" rel="noopener">Pillow Covers<span>→</span></a><a class="prod" href="https://wa.me/256793702186?text=Hi%21%20I%20would%20like%20to%20ask%20about%20your%20mattress%20toppers%20%28sizes%2C%20colours%20and%20prices%29." target="_blank" rel="noopener">Mattress Toppers<span>→</span></a><a class="prod" href="https://wa.me/256793702186?text=Hi%21%20I%20would%20like%20to%20ask%20about%20your%20towels%20%28sizes%2C%20colours%20and%20prices%29." target="_blank" rel="noopener">Towels<span>→</span></a><a class="prod" href="https://wa.me/256793702186?text=Hi%21%20I%20would%20like%20to%20ask%20about%20your%20mattress%20protectors%20%28sizes%2C%20colours%20and%20prices%29." target="_blank" rel="noopener">Mattress Protectors<span>→</span></a><a class="prod" href="https://wa.me/256793702186?text=Hi%21%20I%20would%20like%20to%20ask%20about%20your%20mats%20%28sizes%2C%20colours%20and%20prices%29." target="_blank" rel="noopener">Mats<span>→</span></a><a class="prod" href="https://wa.me/256793702186?text=Hi%21%20I%20would%20like%20to%20ask%20about%20your%20bed%20runners%20%28sizes%2C%20colours%20and%20prices%29." target="_blank" rel="noopener">Bed Runners<span>→</span></a></div>
+    </div>
+  </div>
+</section>
 
-        <!-- Cyber Security Start -->
-        <div class="security" id="security">
-            <div class="container">
-                <div class="section-header text-center wow zoomIn" data-wow-delay="0.1s">
-                    <p>Cyber Security</p>
-                    <h2>Securing Systems</h2>
-                </div>
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <div class="from-l">
+      <div class="eb reveal"><span class="eb-n">07</span><span>Contact</span></div>
+      <h2>Got an idea?<br><em class="it">Let's build it.</em></h2>
+      <p class="muted" style="margin-top:20px;max-width:420px">Open to freelance work and collaborations. I usually reply within a day.</p>
+      <div class="c-links">
+        <a href="mailto:kamukamaosbert2023@gmail.com"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></span>kamukamaosbert2023@gmail.com</a>
+        <a href="tel:+256793702186"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>+256 793 702 186</a>
+      </div>
+    </div>
+    <form class="form from-r" id="contactForm">
+      <div class="two">
+        <input class="field" id="cName" placeholder="Your name" required aria-label="Your name">
+        <input class="field" id="cEmail" type="email" placeholder="Email address" required aria-label="Email address">
+      </div>
+      <input class="field" id="cSubject" placeholder="What's it about?" aria-label="Subject">
+      <textarea class="field" id="cMessage" placeholder="Tell me a bit about the project" required aria-label="Message"></textarea>
+      <div class="form-foot">
+        <small>Or chat with my AI assistant, bottom right.</small>
+        <button class="btn" type="submit"><span>Send message</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></button>
+      </div>
+    </form>
+  </div>
+</section>
 
-                <!-- The three areas of cyber security I work in -->
-                <div class="row">
-                    <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.0s">
-                        <div class="sec-card">
-                            <div class="sec-icon"><i class="fa fa-user-secret"></i></div>
-                            <h3>Ethical Hacking</h3>
-                            <p>Authorised penetration testing of web apps, networks and systems: reconnaissance, scanning, exploitation and clear remediation reports.</p>
-                            <!-- EDIT: tools you actually use -->
-                            <div class="sec-tags">
-                                <span>Nmap</span><span>Burp Suite</span><span>Metasploit</span><span>Wireshark</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
-                        <div class="sec-card">
-                            <div class="sec-icon"><i class="fa fa-search"></i></div>
-                            <h3>Digital Forensics</h3>
-                            <p>Acquiring and analysing evidence from computers, phones and networks, recovering data and reconstructing what happened in an incident.</p>
-                            <div class="sec-tags">
-                                <span>Autopsy</span><span>FTK Imager</span><span>Volatility</span><span>Sleuth Kit</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.4s">
-                        <div class="sec-card">
-                            <div class="sec-icon"><i class="fa fa-terminal"></i></div>
-                            <h3>Bash Scripting on Kali Linux</h3>
-                            <p>Automating recon, scanning, log analysis and evidence collection with Bash scripts on Kali Linux to save time and reduce mistakes.</p>
-                            <div class="sec-tags">
-                                <span>Bash</span><span>Kali Linux</span><span>grep/awk/sed</span><span>cron</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- Cyber Security End -->
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="wordmark reveal">kamukama<span>.</span></div>
+      <div class="socs">
+        <a class="soc" href="https://github.com/kamukamaosbertl" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></a>
+        <a class="soc" href="https://www.linkedin.com/in/kamukamaosbert" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+        <a class="soc" href="https://wa.me/256793702186" target="_blank" rel="noopener" title="WhatsApp" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"/></svg></a>
+        <a class="soc" href="https://x.com/kamukamaosbert" target="_blank" rel="noopener" title="X" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 2h3.4l-7.4 8.5L23 22h-6.8l-5.3-7-6.1 7H1.4l7.9-9L1 2h7l4.8 6.4zm-1.2 18h1.9L7.1 4H5.1z"/></svg></a>
+        <a class="soc" href="https://www.instagram.com/virtualroom_beddingz" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 Kamukama Osbert · Mbarara, Uganda</span><span>Designed &amp; built by me</span>
+    </div>
+  </div>
+</footer>
 
+<a class="to-top" href="#home" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
 
-        <!-- Experience Start -->
-        <div class="experience" id="experience">
-            <div class="container">
-                <header class="section-header text-center wow zoomIn" data-wow-delay="0.1s">
-                    <p>My Resume</p>
-                    <h2>Experience &amp; Education</h2>
-                </header>
-                <!-- EDIT: replace the YEAR placeholders with your real dates -->
-                <div class="timeline">
-                    <div class="timeline-item left wow slideInLeft" data-wow-delay="0.1s">
-                        <div class="timeline-text">
-                            <div class="timeline-date">YEAR - Present</div>
-                            <h2>Founder &amp; CEO</h2>
-                            <h4>Virtual Room Beddings, Mbarara</h4>
-                            <p>
-                                Leading the business, from strategy and operations to customers and growth, in Mbarara district.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="timeline-item right wow slideInRight" data-wow-delay="0.1s">
-                        <div class="timeline-text">
-                            <div class="timeline-date">YEAR - Present</div>
-                            <h2>Frontend Mobile Developer</h2>
-                            <h4>TUKU Ride, Mbarara</h4>
-                            <p>
-                                Building the Passenger and Driver apps of a ride-hailing platform in Flutter (BLoC), working with a team and a separate backend team.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="timeline-item left wow slideInLeft" data-wow-delay="0.1s">
-                        <div class="timeline-text">
-                            <div class="timeline-date">YEAR - YEAR</div>
-                            <h2>Cyber Security Intern</h2>
-                            <h4>KREATIVE CAMPUS, Mbarara</h4>                            <p>
-                                Ethical hacking, digital forensics and Bash scripting on Kali Linux.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="timeline-item right wow slideInRight" data-wow-delay="0.1s">
-                        <div class="timeline-text">
-                            <div class="timeline-date">YEAR - Present</div>
-                            <h2>Freelance Developer &amp; Designer</h2>
-                            <h4>Self-employed</h4>
-                            <p>
-                                Web and mobile development, AI/RAG solutions, security testing and graphic design for clients.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="timeline-item left wow slideInLeft" data-wow-delay="0.1s">
-                        <div class="timeline-text">
-                            <div class="timeline-date">YEAR - Present</div>
-                            <h2>BSc Software Engineering (Year 4)</h2>
-                            <h4>Mbarara University of Science and Technology</h4>
-                            <p>
-                                Software design and development, systems security and modern software practice.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- Experience End -->
+<div class="lb" role="dialog" aria-label="Photo viewer">
+  <button class="x" aria-label="Close">✕</button>
+  <button class="prev" aria-label="Previous photo">‹</button>
+  <div><img src="" alt=""><p></p></div>
+  <button class="next" aria-label="Next photo">›</button>
+</div>
 
-
-        <!-- Banner Start -->
-        <div class="banner wow zoomIn" data-wow-delay="0.1s">
-            <div class="container">
-                <div class="section-header text-center">
-                    <p>Available for Work</p>
-                    <h2>Let's Build <span>Something</span> Great</h2>
-                </div>
-                <div class="container banner-text">
-                    <p style="font-size: 18px; line-height: 1.8; margin-bottom: 20px;">
-                        Got an idea worth building? I'm open to <strong>freelance projects</strong> and <strong>collaborations</strong>. Let's turn it into something real.
-                    </p>
-                    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 30px;">
-                        <span style="padding: 6px 16px; border: 1px solid rgba(255,255,255,.6); border-radius: 30px; font-size: 14px; font-weight: 600;"><i class="fa fa-code"></i> Software Development</span>
-                        <span style="padding: 6px 16px; border: 1px solid rgba(255,255,255,.6); border-radius: 30px; font-size: 14px; font-weight: 600;"><i class="fa fa-robot"></i> AI &amp; RAG</span>
-                        <span style="padding: 6px 16px; border: 1px solid rgba(255,255,255,.6); border-radius: 30px; font-size: 14px; font-weight: 600;"><i class="fa fa-shield-alt"></i> Cyber Security</span>
-                        <span style="padding: 6px 16px; border: 1px solid rgba(255,255,255,.6); border-radius: 30px; font-size: 14px; font-weight: 600;"><i class="fa fa-palette"></i> Design</span>
-                    </div>
-                    <a href="#contact" class="btn">Get In Touch</a>
-                </div>
-            </div>
-        </div>
-        <!-- Banner End -->
-
-
-        <!-- Portfolio Start -->
-        <div class="portfolio" id="portfolio">
-            <div class="container">
-                <div class="section-header text-center wow zoomIn" data-wow-delay="0.1s">
-                    <p>My Work</p>
-                    <h2>Featured Projects</h2>
-                </div>
-                <div class="row">
-                    <div class="col-12">
-                        <ul id="portfolio-filter">
-                            <li data-filter="*" class="filter-active">All</li>
-                            <li data-filter=".filter-1">Mobile Apps</li>
-                            <li data-filter=".filter-2">Web &amp; Systems</li>
-                            <li data-filter=".filter-3">Automation</li>
-                        </ul>
-                    </div>
-                </div>
-                <!-- EDIT: for each project
-                       1. replace the picture (img/projects/...) with a screenshot, keeping the same file name
-                       2. put the real GitHub link: change YOUR-USERNAME and the repo name
-                       3. data-title = the one-line caption people see when they click "+" -->
-                <div class="row portfolio-container">
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-1 wow fadeInUp" data-wow-delay="0.0s">
-                        <div class="portfolio-wrap">
-                            <div class="portfolio-img">
-                                <img src="img/projects/swapp.jpg" alt="Swapp app">
-                            </div>
-                            <div class="portfolio-text">
-                                <div class="pt"><h3>Swapp</h3><small>Flutter app</small></div>
-                                <a class="btn gh" href="https://github.com/kamukamaosbertl/Swaap_App" target="_blank" title="View code on GitHub"><i class="fab fa-github"></i></a>
-                                <a class="btn" href="img/projects/swapp.jpg" data-lightbox="portfolio" data-title="Swapp: Flutter mobile app">+</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-1 wow fadeInUp" data-wow-delay="0.2s">
-                        <div class="portfolio-wrap">
-                            <div class="portfolio-img">
-                                <img src="img/projects/leak-monitor.jpg" alt="Leak Monitor System">
-                            </div>
-                            <div class="portfolio-text two-links">
-                                <div class="pt"><h3>Leak Monitor</h3><small>App + API</small></div>
-                                <!-- two links: the app and its backend -->
-                                <a class="btn gh" href="https://github.com/kamukamaosbertl/leak-monitor-system" target="_blank" title="App code on GitHub"><i class="fab fa-github"></i></a>
-                                <a class="btn gh" href="https://github.com/kamukamaosbertl/leak-monitor-backend" target="_blank" title="Backend code on GitHub"><i class="fa fa-server"></i></a>
-                                <a class="btn" href="img/projects/leak-monitor.jpg" data-lightbox="portfolio" data-title="Leak Monitor System: mobile app with its own backend">+</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-2 wow fadeInUp" data-wow-delay="0.4s">
-                        <div class="portfolio-wrap">
-                            <div class="portfolio-img">
-                                <img src="img/projects/claribox.jpg" alt="ClariBox">
-                            </div>
-                            <div class="portfolio-text">
-                                <div class="pt"><h3>ClariBox</h3><small>AI platform</small></div>
-                                <a class="btn gh" href="https://github.com/kamukamaosbertl/ClariBox-app" target="_blank" title="View code on GitHub"><i class="fab fa-github"></i></a>
-                                <a class="btn" href="img/projects/claribox.jpg" data-lightbox="portfolio" data-title="ClariBox: AI-powered anonymous suggestion box">+</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-2 wow fadeInUp" data-wow-delay="0.6s">
-                        <div class="portfolio-wrap">
-                            <div class="portfolio-img">
-                                <img src="img/projects/mhars.jpg" alt="MHARS">
-                            </div>
-                            <div class="portfolio-text">
-                                <div class="pt"><h3>MHARS</h3><small>System</small></div>
-                                <a class="btn gh" href="https://github.com/kamukamaosbertl/MHARS" target="_blank" title="View code on GitHub"><i class="fab fa-github"></i></a>
-                                <a class="btn" href="img/projects/mhars.jpg" data-lightbox="portfolio" data-title="MHARS: Mental Health Advocacy System">+</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-2 wow fadeInUp" data-wow-delay="0.8s">
-                        <div class="portfolio-wrap">
-                            <div class="portfolio-img">
-                                <img src="img/projects/feza.jpg" alt="Feza Creative Agency">
-                            </div>
-                            <div class="portfolio-text">
-                                <div class="pt"><h3>Feza Creative</h3><small>Website</small></div>
-                                <a class="btn gh" href="https://github.com/ignatioust52/Feza-Creative_Agency" target="_blank" title="View code on GitHub"><i class="fab fa-github"></i></a>
-                                <a class="btn" href="img/projects/feza-full.jpg" data-lightbox="portfolio" data-title="Feza Creative Agency: business portfolio website">+</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 col-sm-12 portfolio-item filter-3 wow fadeInUp" data-wow-delay="1s">
-                        <div class="portfolio-wrap">
-                            <div class="portfolio-img">
-                                <img src="img/projects/cyphex.jpg" alt="Cyphex">
-                            </div>
-                            <div class="portfolio-text">
-                                <div class="pt"><h3>Cyphex</h3><small>Automation</small></div>
-                                <a class="btn gh" href="https://github.com/kamukamaosbertl/Cyphex" target="_blank" title="View code on GitHub"><i class="fab fa-github"></i></a>
-                                <a class="btn" href="img/projects/cyphex.jpg" data-lightbox="portfolio" data-title="Cyphex: automatic liking of WhatsApp statuses">+</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- EDIT: your GitHub profile link -->
-                <div class="text-center github-all wow fadeInUp" data-wow-delay="0.2s">
-                    <a class="btn" href="https://github.com/kamukamaosbertl" target="_blank"><i class="fab fa-github"></i> See All My Projects on GitHub</a>
-                </div>
-            </div>
-        </div>
-        <!-- Portfolio End -->
-
-
-        <!-- Business Start -->
-        <div class="business" id="business">
-            <div class="container">
-                <div class="section-header text-center wow zoomIn" data-wow-delay="0.1s">
-                    <p>My Business</p>
-                    <h2>Virtual Room Beddings &amp; Comfort</h2>
-                </div>
-
-                <!-- Business profile -->
-                <div class="row align-items-center biz-profile">
-                    <div class="col-lg-5 wow fadeInLeft" data-wow-delay="0.1s">
-                        <div class="biz-cover">
-                            <!-- Business logo: to change it, replace img/business/logo.jpg (same name) -->
-                            <img class="biz-logo" src="img/business/logo.jpg" alt="Virtual Room Beddings &amp; Comfort logo">
-                            <span class="biz-badge"><i class="fa fa-map-marker-alt"></i> Mbarara, Uganda</span>
-                        </div>
-                    </div>
-                    <div class="col-lg-7 wow fadeInRight" data-wow-delay="0.1s">
-                        <div class="biz-text">
-                            <h3>Business Profile</h3>
-                            <!-- EDIT: describe the business in your own words -->
-                            <p>
-                                Virtual Room Beddings &amp; Comfort is a Mbarara-based linen business that supplies quality bedding and home textiles, from bedsheets and duvets to towels and mattress toppers. Our goal is simple: comfort you can feel, at prices that make sense.
-                            </p>
-                            <div class="row biz-facts">
-                                <!-- EDIT: replace with your real details -->
-                                <div class="col-sm-6"><i class="fa fa-user-tie"></i><div><strong>Founder &amp; CEO</strong><span>KAMUKAMA OSBERT</span></div></div>
-                                <div class="col-sm-6"><i class="fa fa-calendar-alt"></i><div><strong>Founded</strong><span>2026</span></div></div>
-                                <div class="col-sm-6"><i class="fa fa-bullseye"></i><div><strong>Mission</strong><span>Your comfort is our priority</span></div></div>
-                                <div class="col-sm-6"><i class="fa fa-map-marker-alt"></i><div><strong>Location</strong><span>mile3, Mbarara, Uganda</span></div></div>
-                            </div>
-                        
-                            <!-- EDIT: your products / services -->
-                            <h4>Our Linen Products</h4>
-                            <ul class="biz-list">
-                                <li><i class="fa fa-check-circle"></i> Bedsheets</li>
-                                <li><i class="fa fa-check-circle"></i> Pillows</li>
-                                <li><i class="fa fa-check-circle"></i> Pillow Covers</li>
-                                <li><i class="fa fa-check-circle"></i> Towels</li>
-                                <li><i class="fa fa-check-circle"></i> Mats</li>
-                                <li><i class="fa fa-check-circle"></i> Mattress Protectors</li>
-                                <li><i class="fa fa-check-circle"></i> Duvets</li>
-                                <li><i class="fa fa-check-circle"></i> Duvet Covers</li>
-                                <li><i class="fa fa-check-circle"></i> Mattress Toppers</li>
-                                <li><i class="fa fa-check-circle"></i> Bed Runners</li>
-                            </ul>
-                                                         <a class="btn" href="https://maps.app.goo.gl/jbthQtqhUp85wpx5A" target="_blank"><i class="fab fa-google"></i> Find Us on Google</a>
-                            <!-- EDIT: business WhatsApp number -->
-                            <a class="btn btn-outline" href="https://wa.me/256793702186" target="_blank"><i class="fab fa-whatsapp"></i> Chat With Us</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Photo gallery -->
-                <div class="biz-gallery-head text-center wow fadeInUp" data-wow-delay="0.1s">
-                    <h3>Gallery</h3>
-                    <p>A look inside Virtual Room Beddings</p>
-                </div>
-                <!-- EDIT: replace img/business/photo-1.jpg ... photo-6.jpg with your pictures (keep the same names),
-                     and change the captions in data-title. Copy a whole <div class="col-lg-4 ..."> block to add more photos. -->
-                <div class="row biz-gallery">
-                    <div class="col-lg-4 col-6 wow fadeInUp" data-wow-delay="0.0s">
-                        <a href="img/business/photo-1.jpeg" data-lightbox="business" data-title="Virtual Room Beddings &amp; Comfort"><img src="img/business/photo-1.jpeg" alt="Virtual Room Beddings photo 1"><span><i class="fa fa-search-plus"></i></span></a>
-                    </div>
-                    <div class="col-lg-4 col-6 wow fadeInUp" data-wow-delay="0.1s">
-                        <a href="img/business/photo-2.jpeg" data-lightbox="business" data-title="Virtual Room Beddings &amp; Comfort"><img src="img/business/photo-2.jpeg" alt="Virtual Room Beddings photo 2"><span><i class="fa fa-search-plus"></i></span></a>
-                    </div>
-                    <div class="col-lg-4 col-6 wow fadeInUp" data-wow-delay="0.2s">
-                        <a href="img/business/photo-3.jpeg" data-lightbox="business" data-title="Virtual Room Beddings &amp; Comfort"><img src="img/business/photo-3.jpeg" alt="Virtual Room Beddings photo 3"><span><i class="fa fa-search-plus"></i></span></a>
-                    </div>
-                    <div class="col-lg-4 col-6 wow fadeInUp" data-wow-delay="0.3s">
-                        <a href="img/business/photo-4.jpeg" data-lightbox="business" data-title="Virtual Room Beddings &amp; Comfort"><img src="img/business/photo-4.jpeg" alt="Virtual Room Beddings photo 4"><span><i class="fa fa-search-plus"></i></span></a>
-                    </div>
-                    <div class="col-lg-4 col-6 wow fadeInUp" data-wow-delay="0.4s">
-                        <a href="img/business/photo-5.jpeg" data-lightbox="business" data-title="Virtual Room Beddings &amp; Comfort"><img src="img/business/photo-5.jpeg" alt="Virtual Room Beddings photo 5"><span><i class="fa fa-search-plus"></i></span></a>
-                    </div>
-                    <div class="col-lg-4 col-6 wow fadeInUp" data-wow-delay="0.5s">
-                        <a href="img/business/photo-6.jpeg" data-lightbox="business" data-title="Virtual Room Beddings &amp; Comfort"><img src="img/business/photo-6.jpeg" alt="Virtual Room Beddings photo 6"><span><i class="fa fa-search-plus"></i></span></a>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- Business End -->
-
-
-        <!-- Contact Start -->
-        <div class="contact wow fadeInUp" data-wow-delay="0.1s" id="contact">
-            <div class="container-fluid">
-                <div class="container">
-                    <div class="row align-items-center">
-                        <div class="col-md-4"></div>
-                        <div class="col-md-8">
-                            <div class="contact-form">
-                                <h4 class="text-white mb-3">Let's work together</h4>
-                                <p class="text-white mb-4">Send me a message and I'll get back to you.</p>
-                                <!-- This form opens the visitor's email app with the message filled in.
-                                     EDIT: put your email address in the ME variable at the bottom of this file. -->
-                                <form id="contactForm">
-                                    <div class="control-group mb-3">
-                                        <input type="text" id="cName" class="form-control" placeholder="Your Name" required />
-                                    </div>
-                                    <div class="control-group mb-3">
-                                        <input type="email" id="cEmail" class="form-control" placeholder="Your Email" required />
-                                    </div>
-                                    <div class="control-group mb-3">
-                                        <input type="text" id="cSubject" class="form-control" placeholder="Subject" />
-                                    </div>
-                                    <div class="control-group">
-                                        <textarea id="cMessage" class="form-control" placeholder="Message" required></textarea>
-                                    </div>
-                                    <div>
-                                        <button class="btn" type="submit">Send Message</button>
-                                    </div>
-                                </form>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- Contact End -->
-
-
-        <!-- Footer Start -->
-        <div class="footer wow fadeIn" data-wow-delay="0.3s">
-            <div class="container-fluid">
-                <div class="container">
-                    <div class="footer-info">
-                        <!-- EDIT: your name, phone and email -->
-                        <h2>KAMUKAMA OSBERT</h2>
-                        <h3>Mbarara, Uganda</h3>
-                        <div class="footer-menu">
-                            <p>+256 793 702 186</p>
-                            <p>kamukamaosbert2023@gmail.com</p>
-                        </div>
-                        <!-- EDIT: paste your profile links between the quotes, delete any you don't use -->
-                        <div class="footer-social">
-                            <a href="https://github.com/kamukamaosbertl" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-                            <a href="https://www.linkedin.com/in/kamukamaosbert" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                            <a href="https://wa.me/256793702186" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-                            <a href="https://x.com/kamukamaosbert" target="_blank" title="X / Twitter"><i class="fab fa-twitter"></i></a>
-                            <a href="https://www.instagram.com/virtualroom_beddingz" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="container copyright">
-                    <p>&copy; <a href="#">KAMUKAMA OSBERT</a>, All Rights Reserved |
-
-                    <!--/*** The author’s attribution link must remain intact in the template. ***/-->
-                    <!--/*** If you wish to remove this credit link, please purchase the Pro Version . ***/-->
-                    Designed by <a href="https://kamukamaosbert.com" target="_blank">KAMUKAMA OSBERT</a></p>
-                </div>
-            </div>
-        </div>
-        <!-- Footer End -->
-
-
-        <!-- Back to top button -->
-        <a href="#" class="btn back-to-top"><i class="fa fa-chevron-up"></i></a>
-
-
-        <!-- Pre Loader -->
-        <div id="loader" class="show">
-            <div class="loader"></div>
-        </div>
-
-
-        <!-- JavaScript Libraries -->
-        <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.bundle.min.js"></script>
-        <script src="lib/easing/easing.min.js"></script>
-        <script src="lib/wow/wow.min.js"></script>
-        <script src="lib/waypoints/waypoints.min.js"></script>
-        <script src="lib/typed/typed.min.js"></script>
-        <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-        <script src="lib/isotope/isotope.pkgd.min.js"></script>
-        <script src="lib/lightbox/js/lightbox.min.js"></script>
-
-        <!-- Template Javascript -->
-        <script src="js/main.js"></script>
-
-        <!-- Contact form: sends messages to Gmail via FormSubmit -->
-        <script>
-    document.getElementById("contactForm").addEventListener("submit", function (e) {
-        e.preventDefault();
-        var btn = this.querySelector("button");
-        btn.disabled = true; btn.textContent = "Sending...";
-
-        fetch("https://formsubmit.co/ajax/kamukamaosbert2023@gmail.com", {
-            method: "POST",
-            headers: { "Content-Type": "application/json", "Accept": "application/json" },
-            body: JSON.stringify({
-                name: document.getElementById("cName").value,
-                email: document.getElementById("cEmail").value,
-                _subject: document.getElementById("cSubject").value || "New message from your portfolio",
-                message: document.getElementById("cMessage").value,
-                _template: "table"
-            })
-        })
-        .then(function (r) { return r.json(); })
-        .then(function () {
-            btn.textContent = "Message Sent ✓";
-            document.getElementById("contactForm").reset();
-        })
-        .catch(function () {
-            btn.disabled = false; btn.textContent = "Send Message";
-            alert("Sorry, the message didn't send. Please try again or WhatsApp me.");
-        });
-    });
-</script>
-
-    <link href="chat-widget/css/chatbot.css" rel="stylesheet">
-    <script src="chat-widget/js/chatbot.js" data-api="https://kos-chatbot.onrender.com"></script>
-    </body>
+<script src="js/site.js"></script>
+<link href="chat-widget/css/chatbot.css" rel="stylesheet">
+<script src="chat-widget/js/chatbot.js" data-api="https://kos-chatbot.onrender.com"></script>
+</body>
 </html>
