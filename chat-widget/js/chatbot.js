@@ -24,7 +24,21 @@
     var launcher = el("button", "kos-chat-launcher");
     launcher.type = "button";
     launcher.setAttribute("aria-label", "Open chat");
-    launcher.innerHTML = '<i class="fa fa-comment-dots" aria-hidden="true"></i><i class="fa fa-times" aria-hidden="true"></i>';
+    launcher.innerHTML =
+        '<span class="kos-rim" aria-hidden="true"></span><span class="kos-halo" aria-hidden="true"></span>' +
+        '<span class="kos-av"><svg class="kos-ico-spark" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l1.8 5.2L19 9l-5.2 1.8L12 16l-1.8-5.2L5 9l5.2-1.8zM19 14l.9 2.1L22 17l-2.1.9L19 20l-.9-2.1L16 17l2.1-.9zM5 15l.7 1.6L7.3 17l-1.6.7L5 19.3l-.7-1.6L2.7 17l1.6-.7z"/></svg><span class="kos-ico-x"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span><span class="kos-online" aria-hidden="true"></span></span>' +
+        '<span class="kos-lbl"><b>Ask my AI<span class="kos-dots" aria-hidden="true"><i></i><i></i><i></i></span></b><small>Online · replies instantly</small></span>';
+
+    // greeting bubble above the launcher, shown once per visit until dismissed
+    var tip = el("div", "kos-tip");
+    tip.hidden = true;
+    tip.innerHTML = '<button type="button" class="kos-tip-x" aria-label="Dismiss"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><b>Osbert\'s AI assistant</b>Hi 👋 Ask me about my projects, services or bedding prices.';
+    var tipDismissed = false;
+    try { tipDismissed = sessionStorage.getItem("kosTip") === "1"; } catch (e) {}
+    function hideTip(remember) {
+        tip.hidden = true;
+        if (remember) { tipDismissed = true; try { sessionStorage.setItem("kosTip", "1"); } catch (e) {} }
+    }
 
     var panel = el("div", "kos-chat-panel");
     panel.setAttribute("role", "dialog");
@@ -32,14 +46,15 @@
     panel.hidden = true;
 
     var head = el("div", "kos-chat-head");
-    var avatar = el("span", "kos-chat-avatar", "KOS");
+    var avatar = el("span", "kos-chat-avatar");
+    avatar.innerHTML = '<svg class="kos-ico-spark" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l1.8 5.2L19 9l-5.2 1.8L12 16l-1.8-5.2L5 9l5.2-1.8zM19 14l.9 2.1L22 17l-2.1.9L19 20l-.9-2.1L16 17l2.1-.9zM5 15l.7 1.6L7.3 17l-1.6.7L5 19.3l-.7-1.6L2.7 17l1.6-.7z"/></svg>';
     var titles = el("div", "kos-chat-titles");
-    titles.appendChild(el("strong", "", "Ask Osbert's assistant"));
-    titles.appendChild(el("span", "", "Usually replies in seconds"));
+    titles.appendChild(el("strong", "", "Osbert's AI assistant"));
+    titles.appendChild(el("span", "", "Online · replies instantly"));
     var close = el("button", "kos-chat-close");
     close.type = "button";
     close.setAttribute("aria-label", "Close chat");
-    close.innerHTML = '<i class="fa fa-times" aria-hidden="true"></i>';
+    close.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
     head.appendChild(avatar); head.appendChild(titles); head.appendChild(close);
 
     var log = el("div", "kos-chat-log");
@@ -62,7 +77,7 @@
     var sendBtn = el("button", "kos-chat-send");
     sendBtn.type = "submit";
     sendBtn.setAttribute("aria-label", "Send");
-    sendBtn.innerHTML = '<i class="fa fa-paper-plane" aria-hidden="true"></i>';
+    sendBtn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>';
     form.appendChild(input); form.appendChild(sendBtn);
 
     var foot = el("div", "kos-chat-foot");
@@ -73,7 +88,18 @@
     panel.appendChild(head); panel.appendChild(log); panel.appendChild(chips);
     panel.appendChild(form); panel.appendChild(foot);
     document.body.appendChild(panel);
+    document.body.appendChild(tip);
     document.body.appendChild(launcher);
+
+    tip.addEventListener("click", function (e) {
+        if (e.target.closest(".kos-tip-x")) { hideTip(true); return; }
+        open();
+    });
+    // pop the greeting after a moment, only near the top of the page so it never sits under other buttons
+    setTimeout(function () {
+        if (!tipDismissed && panel.hidden && window.scrollY < 500) tip.hidden = false;
+    }, 2500);
+    window.addEventListener("scroll", function () { if (window.scrollY >= 500) hideTip(false); }, { passive: true });
 
     // ---------- messages ----------
     // Bot text is inserted as plain text; only http(s) links are turned into real links.
@@ -153,6 +179,7 @@
     // ---------- open / close ----------
     var greeted = false;
     function open() {
+        hideTip(true);
         panel.hidden = false;
         launcher.classList.add("is-open");
         launcher.setAttribute("aria-label", "Close chat");
